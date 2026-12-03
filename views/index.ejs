@@ -1,0 +1,45 @@
+<%- include('partials/header') %>
+<%- include('partials/navbar') %>
+
+<main class="container" style="padding-top: 48px;">
+  <section style="padding: 36px; border-radius: 16px; background: #1e293b; border: 1px solid #334155;">
+    <span style="display: inline-block; background: rgba(56, 189, 248, 0.15); color: #38bdf8; padding: 4px 12px; border-radius: 999px; font-size: 12px; font-weight: 700;">
+      RESTful Mock JSON API
+    </span>
+    <h1 style="font-size: 38px; line-height: 1.2; margin-top: 16px; color: #f8fafc;">
+      Realistic JSON Data for Rapid Prototyping
+    </h1>
+    <p style="margin-top: 14px; max-width: 680px; color: #cbd5e1;">
+      Query paginated collections and individual records across Posts, Products, Users, and Recipes backed by MongoDB and served via Express with server-rendered EJS documentation.
+    </p>
+    <div style="display: flex; flex-wrap: wrap; gap: 12px; margin-top: 24px;">
+      <a href="/docs" class="btn btn-primary">Explore API Docs</a>
+      <a href="/api/products?limit=4&skip=0" class="btn btn-secondary">Sample JSON: /api/products</a>
+    </div>
+  </section>
+
+  <section style="display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 16px; margin-top: 28px;">
+    <div style="background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px;">
+      <div style="font-size: 12px; color: #94a3b8; text-transform: uppercase;">Posts</div>
+      <div style="font-size: 28px; font-weight: 800; color: #38bdf8; margin-top: 4px;"><%= stats.posts %></div>
+      <code style="font-size: 12px; color: #cbd5e1;">GET /api/posts</code>
+    </div>
+    <div style="background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px;">
+      <div style="font-size: 12px; color: #94a3b8; text-transform: uppercase;">Products</div>
+      <div style="font-size: 28px; font-weight: 800; color: #38bdf8; margin-top: 4px;"><%= stats.products %></div>
+      <code style="font-size: 12px; color: #cbd5e1;">GET /api/products</code>
+    </div>
+    <div style="background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px;">
+      <div style="font-size: 12px; color: #94a3b8; text-transform: uppercase;">Users</div>
+      <div style="font-size: 28px; font-weight: 800; color: #38bdf8; margin-top: 4px;"><%= stats.users %></div>
+      <code style="font-size: 12px; color: #cbd5e1;">GET /api/users</code>
+    </div>
+    <div style="background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 20px;">
+      <div style="font-size: 12px; color: #94a3b8; text-transform: uppercase;">Recipes</div>
+      <div style="font-size: 28px; font-weight: 800; color: #38bdf8; margin-top: 4px;"><%= stats.recipes %></div>
+      <code style="font-size: 12px; color: #cbd5e1;">GET /api/recipes</code>
+    </div>
+  </section>
+</main>
+
+<%- include('partials/footer') %>

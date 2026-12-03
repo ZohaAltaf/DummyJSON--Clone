@@ -1,0 +1,52 @@
+<%- include('partials/header') %>
+<%- include('partials/navbar') %>
+
+<main class="container" style="padding-top: 48px;">
+  <h1 style="font-size: 32px; color: #f8fafc;">API Documentation</h1>
+  <p style="margin-top: 10px; color: #cbd5e1;">
+    Base URL: <code><%= baseUrl %></code> · Query params supported on list routes: <code>?limit=10&amp;skip=0</code>
+  </p>
+
+  <section style="margin-top: 28px; display: grid; gap: 12px;">
+    <div style="background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 16px;">
+      <code>GET /api/posts</code> &amp; <code>GET /api/posts/:id</code>
+    </div>
+    <div style="background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 16px;">
+      <code>GET /api/products</code> &amp; <code>GET /api/products/:id</code>
+    </div>
+    <div style="background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 16px;">
+      <code>GET /api/users</code> &amp; <code>GET /api/users/:id</code>
+    </div>
+    <div style="background: #1e293b; border: 1px solid #334155; border-radius: 10px; padding: 16px;">
+      <code>GET /api/recipes</code> &amp; <code>GET /api/recipes/:id</code>
+    </div>
+  </section>
+
+  <section style="margin-top: 32px; display: grid; gap: 20px; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));">
+    <div>
+      <h2 style="font-size: 16px; color: #38bdf8; margin-bottom: 10px;">Fetch Example (JavaScript)</h2>
+      <pre><code>fetch("<%= baseUrl %>/api/products?limit=2&amp;skip=0")
+  .then((res) => res.json())
+  .then((data) => console.log(data));</code></pre>
+    </div>
+
+    <div>
+      <h2 style="font-size: 16px; color: #38bdf8; margin-bottom: 10px;">Sample JSON Response</h2>
+      <pre><code>{
+  "products": [
+    {
+      "id": 1,
+      "title": "Mechanical Studio Keyboard",
+      "category": "electronics",
+      "price": 129
+    }
+  ],
+  "total": 4,
+  "skip": 0,
+  "limit": 2
+}</code></pre>
+    </div>
+  </section>
+</main>
+
+<%- include('partials/footer') %>

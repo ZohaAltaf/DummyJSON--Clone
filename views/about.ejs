@@ -1,0 +1,21 @@
+<%- include('partials/header') %>
+<%- include('partials/navbar') %>
+
+<main class="container" style="padding-top: 48px; max-width: 820px;">
+  <h1 style="font-size: 32px; color: #f8fafc;">About This Project</h1>
+  <p style="margin-top: 12px; color: #cbd5e1;">
+    Built as part of Backend-Assignment-01, this application provides a DummyJSON-style REST API alongside server-rendered documentation pages.
+  </p>
+
+  <div style="margin-top: 28px; background: #1e293b; border: 1px solid #334155; border-radius: 12px; padding: 24px;">
+    <h2 style="font-size: 18px; color: #38bdf8;">Architecture &amp; Tech Stack</h2>
+    <ul style="margin-top: 12px; padding-left: 20px; color: #cbd5e1; display: grid; gap: 8px;">
+      <li><strong>Runtime &amp; Framework:</strong> Node.js with Express.js using ES Modules (<code>import</code>/<code>export</code>).</li>
+      <li><strong>Database:</strong> MongoDB Atlas connected via the official native <code>MongoClient</code> driver.</li>
+      <li><strong>Views:</strong> EJS templates with shared partials (<code>header.ejs</code>, <code>navbar.ejs</code>, <code>footer.ejs</code>).</li>
+      <li><strong>Deployment:</strong> Hosted on Vercel.</li>
+    </ul>
+  </div>
+</main>
+
+<%- include('partials/footer') %>

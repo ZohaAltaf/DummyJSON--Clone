@@ -1,0 +1,46 @@
+<style>
+  .site-nav {
+    border-bottom: 1px solid #1e293b;
+    background: rgba(15, 23, 42, 0.95);
+    position: sticky;
+    top: 0;
+    z-index: 20;
+  }
+  .site-nav-inner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 64px;
+  }
+  .site-brand {
+    font-weight: 800;
+    font-size: 18px;
+    color: #38bdf8;
+  }
+  .site-brand span {
+    color: #e2e8f0;
+  }
+  .site-links {
+    display: flex;
+    gap: 22px;
+    font-size: 14px;
+    font-weight: 600;
+  }
+  .site-link {
+    color: #cbd5e1;
+  }
+  .site-link.active {
+    color: #38bdf8;
+  }
+</style>
+
+<nav class="site-nav">
+  <div class="container site-nav-inner">
+    <a href="/" class="site-brand">DummyJSON<span>Clone</span></a>
+    <div class="site-links">
+      <a href="/" class="site-link <%= (typeof activePage !== 'undefined' && activePage === 'home') ? 'active' : '' %>">Home</a>
+      <a href="/docs" class="site-link <%= (typeof activePage !== 'undefined' && activePage === 'docs') ? 'active' : '' %>">Docs</a>
+      <a href="/about" class="site-link <%= (typeof activePage !== 'undefined' && activePage === 'about') ? 'active' : '' %>">About</a>
+    </div>
+  </div>
+</nav>
